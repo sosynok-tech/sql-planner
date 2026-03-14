@@ -1,0 +1,83 @@
+h1{
+    color:rgb(63, 68, 61);
+
+}
+input{
+    width:100%
+    
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(90deg, #b5bbb7, #444346);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: rgba(192, 190, 190, 0.384);
+    padding: 30px;
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.479);
+}
+
+h1 {
+    text-align: center;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+button {
+    background: #00000094; 
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background:#4e7c58;
+}
+
+.event {
+    background: #f4f4f4;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.priority-low {
+    color: rgb(77, 112, 77);
+}
+
+.priority-medium {
+    color: rgb(235, 200, 135);
+}
+
+.priority-high {
+    color: rgb(196, 115, 115);
+}
+
+.delete-img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-img:hover {
+    transform: scale(1.2);
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>планувальник</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1 style="font-size:30px;font-family: cursive;">планувальник</h1>
+    <form method="POST" class="task-form">
+        <input type="text" name="title" placeholder="Назва події" required>
+        <input type="date" name="date" required>
+        <input type="time" name="time" required>
+        <select name="priority">
+            <option value="да пофіг патом доделаю">низький пріорітет</option>
+            <option value="ну нада би щас">середній пріорітет</option>
+            <option value="оойой січос нада">високий пріорітет</option>
+        </select>
+        <button type="submit">Додати подію</button>
+    </form>
+<hr>
+{% for event in events %}
+<div class="event">
+    <div>
+        <strong>{{ event[1] }}</strong><br>
+        {{ event[2] }} | {{ event[3] }}<br>
+        {% if event[4] == "да пофіг патом доделаю" %}
+            <span class="priority-low">{{ event[4] }}</span>
+        {% elif event[4] == "ну нада би щас" %}
+            <span class="priority-medium">{{ event[4] }}</span>
+        {% else %}
+            <span class="priority-high">{{ event[4] }}</span>
+        {% endif %}
+    </div>
+    <a href="/delete/{{ event[0] }}">
+        <img src="{{ url_for('static', filename='4e2ad6e91775771de09bca353733dff0.jpg') }}" class="delete-img">
+    </a>
+</div>
+{% endfor %}
+</div>
+</body>
+</html>
+</html>
